@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPS Scenario — политика конфиденциальности</title>
+  <style>
+    body { margin: 0; color: #172630; background: #f5f7f9; font: 1rem/1.6 system-ui, sans-serif; }
+    main { max-width: 48rem; margin: auto; padding: 2rem 1.25rem 3rem; }
+    h1, h2, h3 { line-height: 1.24; }
+    h2 { margin-top: 2rem; }
+    a { color: #006658; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Политика конфиденциальности GPS Scenario</h1>
+  <p>Разработчик — Vadim Koratau. Контакт по вопросам конфиденциальности — <a href="mailto:mvn.vtb@gmail.com">mvn.vtb@gmail.com</a>. Дата вступления в силу — 28 ноября 2026 года.</p>
+  <p><a href="#english">English version</a></p>
+
+  <h2>Местоположение и тестовые координаты</h2>
+  <p>GPS Scenario передаёт Android выбранные вами синтетические координаты для проверки приложений. Точка может быть выбрана на карте, введена вручную или вставлена из буфера обмена нажатием кнопки «Вставить». Сеанс начинается по вашему нажатию и завершается по команде «Стоп» или автоматически через 30 минут.</p>
+  <p>Когда доступны сервисы Google Play, приложение запрашивает доступ к приблизительному местоположению для передачи тестового фикса в Fused Location Provider. Код GPS Scenario формирует координаты из выбранной тестовой точки. Он не запрашивает реальные фиксы, точное или фоновое местоположение. Обработка данных в системных службах Google регулируется их условиями. <a href="https://policies.google.com/privacy">Политика конфиденциальности Google</a>.</p>
+
+  <h2>Загрузка карты</h2>
+  <p>Для отображения карты библиотека MapLibre запрашивает по HTTPS стили и фрагменты карты у OpenFreeMap. При таком запросе сервер получает сетевые данные, включая IP-адрес и адрес запрошенного ресурса. По адресу фрагмента может быть видна область карты, открытая в приложении. OpenFreeMap описывает обработку IP-адресов, журналирование ошибок и сроки хранения в своей политике. <a href="https://openfreemap.org/privacy/">Политика конфиденциальности OpenFreeMap</a>.</p>
+
+  <h2>Хранение, защита и удаление</h2>
+  <p>Служебные настройки и картографический кэш хранятся на устройстве в хранилище приложения. Пользовательские аккаунты, облачная история тестовых точек, реклама и платежи отсутствуют. Чтобы удалить локальные настройки и кэш, очистите хранилище GPS Scenario в настройках Android или удалите приложение. По вопросам журналов стороннего сервиса можно обратиться к его оператору по контакту, указанному в его политике.</p>
+  <p>Запросы карты защищены HTTPS. Доступ к тестовой геолокации и уведомлениям управляется настройками Android. Сайт политики размещён на GitHub Pages. При его посещении GitHub ведёт журнал IP-адресов для защиты сервиса. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Политика GitHub</a>.</p>
+  <p>По вопросам этой политики пишите на <a href="mailto:mvn.vtb@gmail.com">mvn.vtb@gmail.com</a>.</p>
+
+  <section id="english" lang="en">
+    <h2>GPS Scenario Privacy Policy</h2>
+    <p>Developer — Vadim Koratau. Privacy contact — <a href="mailto:mvn.vtb@gmail.com">mvn.vtb@gmail.com</a>. Effective date — November 28, 2026.</p>
+
+    <h3>Location and test coordinates</h3>
+    <p>GPS Scenario sends synthetic coordinates you select to Android for app testing. You can pick a point on the map, enter it manually, or paste it from the clipboard by tapping Paste. You start each session, and it ends when you tap Stop or automatically after 30 minutes.</p>
+    <p>Where Google Play services is available, GPS Scenario requests approximate location permission to send a test fix to the Fused Location Provider. The app code builds each fix from your selected test point. It does not request physical location fixes or precise or background location access. Google system services process data under their own policy. <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h3>Map requests</h3>
+    <p>MapLibre requests styles and tiles from OpenFreeMap over HTTPS. The server receives network details, such as the IP address and requested resource URL. A tile URL can reveal the area shown in the app. OpenFreeMap explains its handling of IP addresses, error logs, and retention in its policy. <a href="https://openfreemap.org/privacy/">OpenFreeMap Privacy Policy</a>.</p>
+
+    <h3>Storage, security, and deletion</h3>
+    <p>The app stores operational settings and map cache in its storage on the device. It has no user accounts, cloud history of test points, ads, or payments. To remove local settings and cache, clear the app's storage in Android settings or uninstall it. For questions about a third-party provider's logs, use the contact in that provider's policy.</p>
+    <p>Map requests use HTTPS. Android settings control mock-location selection and notification access. GitHub Pages hosts this policy. GitHub logs visitor IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    <p>For questions about this policy, contact <a href="mailto:mvn.vtb@gmail.com">mvn.vtb@gmail.com</a>.</p>
+  </section>
+</main>
+</body>
+</html>
